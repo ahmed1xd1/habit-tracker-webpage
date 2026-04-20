@@ -1,16 +1,49 @@
-# React + Vite
+# ✨ Habit Tracker Web
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, minimalist, and highly functional habit tracker built for consistency. This application uses a "classic paper" aesthetic combined with modern productivity features to help you build and maintain your daily habits.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Weekly-First Tracking**: View your progress in 7-day blocks, making your goals feel manageable and focused.
+- **🛡️ Shield System**: Use a limited number of "Shields" per month to protect your streaks on days when life gets in the way.
+- **🌓 Adaptive Dark Mode**: Seamlessly toggle between Light and Dark modes. Your preference is saved automatically and respects your system settings by default.
+- **📊 Habits Insights**: Visualize your consistency with completion rates and "Best Streak" counters for every habit.
+- **📝 Journaling & Notes**: Keep context for your habits. Add daily notes to track your thoughts or obstacles for specific habits.
+- **🎨 Dynamic Themes**: Each week features a unique accent color (Teal, Rose, Gold, Indigo) to keep the experience fresh.
+- **📱 Responsive Design**: Optimized for both desktop and mobile web browsing.
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Framework**: [React 19](https://react.dev/)
+- **Build Tool**: [Vite 6](https://vitejs.dev/)
+- **Styling**: [Tailwind CSS v4](https://tailwindcss.com/) (Using the new CSS-first configuration)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **State Management**: Custom React Hooks (`useHabits`)
 
-## Expanding the ESLint configuration
+## 🏗️ Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- `src/components/`: Modular UI components (Header, SummaryCard, HabitRow, etc.)
+- `src/hooks/`: Business logic and state management (`useHabits.js`)
+- `src/App.jsx`: Main application assembly and layout
+- `src/index.css`: Tailwind v4 configuration and global styles
+
+## ⚡ Quick Start
+
+1. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+2. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
+
+3. **Build for production**:
+   ```bash
+   npm run build
+   ```
+
+---
+
+Created with ❤️ by Gemini CLI
